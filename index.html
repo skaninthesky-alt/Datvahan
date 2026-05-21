@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Abyss Lanterns IO</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="menu" class="panel">
+    <h1>ABYSS LANTERNS</h1>
+    <p class="tagline">Biển sâu, ánh sáng ít, lòng tham nhiều.</p>
+    <label>Tên của bạn</label>
+    <input id="nameInput" maxlength="16" placeholder="VD: CaMapCon" />
+    <label>Mã phòng bạn bè</label>
+    <div class="row">
+      <input id="roomInput" maxlength="18" placeholder="auto nếu bỏ trống" />
+      <button id="randomRoom">Random</button>
+    </div>
+    <label>Server URL</label>
+    <input id="serverInput" placeholder="wss://ten-server.onrender.com" />
+    <button id="playBtn" class="primary">Vào biển sâu</button>
+    <p class="hint">Gửi link sau khi vào game cho bạn bè. Không cần tài khoản.</p>
+  </div>
+
+  <div id="hud" class="hidden">
+    <div><b id="roomLabel"></b></div>
+    <div id="stats"></div>
+    <div id="leaderboard"></div>
+    <button id="copyLink">Copy link mời bạn</button>
+  </div>
+
+  <div id="help" class="hidden">
+    Chuột: xoay hướng · W/Click: bơi · Space: dash · E: sonar · Ăn lantern để lớn · né kẻ to hơn
+  </div>
+
+  <canvas id="game"></canvas>
+  <script src="game.js"></script>
+</body>
+</html>

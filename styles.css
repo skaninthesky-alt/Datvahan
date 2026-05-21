@@ -1,0 +1,23 @@
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; overflow: hidden; font-family: Inter, system-ui, Arial, sans-serif; background: #020617; color: #e0f2fe; }
+canvas { display: block; width: 100vw; height: 100vh; background: radial-gradient(circle at center, #082f49 0%, #020617 55%, #000 100%); }
+.panel { position: fixed; inset: 50% auto auto 50%; transform: translate(-50%, -50%); width: min(440px, 92vw); padding: 28px; border: 1px solid rgba(125, 211, 252, .25); border-radius: 24px; background: rgba(2, 6, 23, .86); backdrop-filter: blur(18px); box-shadow: 0 0 60px rgba(14, 165, 233, .18); z-index: 5; }
+h1 { margin: 0; letter-spacing: 4px; font-size: 34px; color: #67e8f9; text-shadow: 0 0 24px #0891b2; }
+.tagline { color: #a5f3fc; margin-top: 8px; }
+label { display: block; margin: 16px 0 7px; color: #bae6fd; font-size: 13px; text-transform: uppercase; letter-spacing: 1px; }
+input { width: 100%; padding: 13px 14px; border-radius: 14px; border: 1px solid rgba(186,230,253,.25); background: rgba(8,47,73,.55); color: white; outline: none; }
+input:focus { border-color: #22d3ee; box-shadow: 0 0 0 3px rgba(34,211,238,.12); }
+button { cursor: pointer; border: 0; border-radius: 14px; padding: 12px 14px; color: white; background: rgba(14,165,233,.35); }
+button:hover { filter: brightness(1.15); }
+.primary { width: 100%; margin-top: 20px; padding: 15px; background: linear-gradient(135deg, #06b6d4, #7c3aed); font-weight: 800; letter-spacing: 1px; }
+.row { display: flex; gap: 8px; }
+.row input { flex: 1; }
+.hint { color: #93c5fd; font-size: 13px; line-height: 1.45; }
+.hidden { display: none !important; }
+#hud { position: fixed; top: 14px; left: 14px; width: 260px; padding: 14px; z-index: 3; border-radius: 18px; background: rgba(2,6,23,.52); border: 1px solid rgba(125,211,252,.18); backdrop-filter: blur(12px); }
+#stats { margin: 8px 0; color: #bae6fd; font-size: 14px; }
+#leaderboard { margin-top: 10px; font-size: 14px; }
+#leaderboard div { display: flex; justify-content: space-between; padding: 3px 0; }
+#copyLink { width: 100%; margin-top: 10px; font-size: 12px; padding: 9px; }
+#help { position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); z-index: 3; padding: 10px 14px; border-radius: 999px; background: rgba(2,6,23,.55); border: 1px solid rgba(125,211,252,.18); color: #bae6fd; font-size: 13px; }
